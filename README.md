@@ -1,6 +1,6 @@
 # Hi, I'm Jiahao Pan (Jake)
 
-Undergraduate student majoring in **Data Science and Big Data Technology** at **Ocean University of China (OUC)**.
+Majoring in **Data Science and Big Data Technology** at **Ocean University of China (OUC)**.
 Open-source contributor focused on **Python**, **AI/ML infrastructure**, and **data tooling**.
 
 ## Selected Open Source Contributions
